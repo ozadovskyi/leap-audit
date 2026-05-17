@@ -34,6 +34,24 @@ If a third-party vendor triples their price or goes down for 48 hours, what's th
 
 Produce the vendor map. One paragraph on concentration and exit risk, score, justification.
 
+## Library variant
+
+For OSS libraries, "vendor surface" maps to the dependency and distribution surface:
+
+- runtime dependency count (`dependencies`, not `devDependencies`)
+- transitive dependency depth
+- registry distribution (single registry vs multi-registry)
+- dependency-audit cadence (Dependabot, Renovate, manual)
+
+Library rubric bands:
+
+- **0** — many runtime deps (>20), no audit
+- **2** — moderate deps (10–20), no audit
+- **4** — moderate deps (5–10), dependency updates routine
+- **6** — few runtime deps (<5), single registry
+- **8** — zero runtime dependencies and multi-registry distribution
+- **10** — band 8 plus provenance attestation and a dependency-audit gate in CI
+
 ## Rubric
 
 - **0** — no inventory of vendors, dependencies never updated, single-source on critical path

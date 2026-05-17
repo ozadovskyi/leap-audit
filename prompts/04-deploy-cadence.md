@@ -34,6 +34,25 @@ How long does it take for a merged PR to reach production? How often does produc
 
 Measure: how many deploys in the last 30 days? Time from merge to prod for the median PR? One paragraph, score, justification.
 
+## Library variant
+
+For OSS libraries published to npm / PyPI / crates / Maven Central, read this dimension as release cadence:
+
+- "deploy" — a package release on the registry
+- "deploy cadence" — release tags per quarter
+- "rollback" — `npm deprecate` / `yank` / equivalent registry action
+- "canary" — a pre-release channel (`@next`, `@canary`, `--pre`)
+- "merge-to-prod time" — merge-to-release-tag time, measured by tag timestamps
+
+Library rubric bands:
+
+- **0** — no automated release; manual `npm publish` from a developer machine
+- **2** — automated CI release but no test gates
+- **4** — automated release with basic test gates
+- **6** — automated release with full test + lint + type-check gates
+- **8** — fully automated release with provenance attestation and multi-registry distribution
+- **10** — band 8 plus continuous release on every merge and observable release health
+
 ## Rubric
 
 - **0** — no automated deploy, production updated manually
