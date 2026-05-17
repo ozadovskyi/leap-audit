@@ -33,6 +33,15 @@ Is the AI a coworker with real access to the codebase, tests, and deploys — or
 
 One paragraph, score, justification.
 
+## AI-native product variant
+
+If the target ships LLMs as part of its product (not just uses LLMs in development), keep the dim 03 / dim 12 boundary explicit:
+
+- dim 03 — how the team's engineers use AI to build the product
+- dim 12 — how the product's own AI features run in production
+
+A team can score high on one and low on the other: a product can ship LLMs to users yet not use AI in its own development at all. When auditing an AI-native product, score both dimensions independently, and do not count "ships AI" as evidence for dim 03.
+
 ## Rubric
 
 Dimension 03 sums 5 sub-scores of 0–2 each, total 0–10. Sub-divided so that partial adoption earns partial credit instead of collapsing to a single band.

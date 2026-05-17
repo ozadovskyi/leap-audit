@@ -41,6 +41,15 @@ If the product does NOT use LLMs in production, score this **N/A** and subtract 
 
 Produce a list of LLM integration points. For each: prompt location, model, cost visibility, eval coverage, fallback. One paragraph, score, justification. Use N/A if no LLM in production.
 
+## AI-native product variant
+
+If the target ships LLMs as part of its product (not just uses LLMs in development), keep the dim 03 / dim 12 boundary explicit:
+
+- dim 03 — how the team's engineers use AI to build the product
+- dim 12 — how the product's own AI features run in production
+
+A team can score high on one and low on the other: a product can ship LLMs to users yet not use AI in its own development at all. Score both dimensions independently; do not let strong product AI inflate dim 03.
+
 ## Rubric
 
 - **0** — LLM in production, no prompt versioning, no cost tracking, no fallbacks
