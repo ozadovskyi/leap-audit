@@ -35,9 +35,34 @@ One paragraph, score, justification.
 
 ## Rubric
 
-- **0** — no agent tools in use, or use is explicitly banned by policy
-- **2** — agents used for autocomplete, no repo-level integration, no shared config
-- **4** — at least one agent config file exists, some engineers use it, no enforced discipline
-- **6** — shared agent config, methodology documented, agents write non-trivial code under review
-- **8** — agents have tool access (tests, logs, ticketing), delegated tasks ship to production regularly
-- **10** — agents are first-class contributors: MCP integrations, shared prompt library, documented delegation patterns, observable agent behavior (cost, failure rate, time-to-PR)
+Dimension 03 sums 5 sub-scores of 0–2 each, total 0–10. Sub-divided so that partial adoption earns partial credit instead of collapsing to a single band.
+
+### 03a — Agent guidance file
+
+- **0** — no `CLAUDE.md` / `AGENTS.md` / `.github/copilot-instructions.md`
+- **1** — file exists but minimal (commands only, no rules or methodology)
+- **2** — file exists, maintained, with explicit code style and delegation guidance
+
+### 03b — Editor/IDE agent configuration
+
+- **0** — no `.cursor` / `.windsurf` / `.continue` / equivalent
+- **1** — config exists but minimal
+- **2** — config exists with custom rules or context files
+
+### 03c — MCP or agent-tool integration
+
+- **0** — no `.mcp.json` / `.vscode/mcp.json` / `.claude/settings.json`
+- **1** — MCP config with one server
+- **2** — multiple MCP servers configured
+
+### 03d — Agent-driven CI workflow
+
+- **0** — no agent-named workflows in `.github/workflows/`
+- **1** — one agent workflow exists
+- **2** — multiple agent workflows, or a methodology-enforcement workflow
+
+### 03e — Delegation patterns and bot commits
+
+- **0** — no bot commits, no documented delegation
+- **1** — bot commits in the last 90 days, or documented delegation (not both)
+- **2** — bot commits in the last 90 days and documented delegation guidance
